@@ -27,7 +27,7 @@ Current backend work includes REST API development, type-safe PostgreSQL data ac
 
 A public technical showcase is coming soon while the main development repository remains private.
 
-[View the PalateCAT Showcase](https://jg292202.github.io/palatecat-showcase)
+[View the PalateCAT Showcase](https://jg292202.github.com/palatecat-showcase)
 
 ### CS 499 Software Engineering ePortfolio
 
